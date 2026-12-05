@@ -35,7 +35,7 @@ ____
 <br />
 <br />
 
-[Example iceberg here!](https://github.com/Eight8100/interactive-iceberg/blob/main/Galaxy%20on%20Fire%20Iceberg.zip)
+[Here's an example iceberg you can try — a Galaxy on Fire 2 themed one!](https://github.com/Eight8100/interactive-iceberg/blob/main/Galaxy%20on%20Fire%20Iceberg.zip)
 
 Just download, and then load the .zip in the Creator. Feel free to unpack the .zip and see how it all works.
 
